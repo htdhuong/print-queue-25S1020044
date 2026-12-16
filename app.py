@@ -26,7 +26,8 @@ def xem_hang_doi():
 
 
 def in_tiep():
-    pass
+    if not hang_doi or giay_con < hang_doi[0]["so_trang"]:
+        return -1
 
 
 if __name__ == "__main__":
